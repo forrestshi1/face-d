@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+
+logs/*.csv
+reports/*.png
+captures/*.jpg
+captures/*.jpeg
+captures/*.png
+
+!logs/.gitkeep
+!reports/.gitkeep
+!captures/.gitkeep
